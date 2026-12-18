@@ -5,13 +5,20 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron ."
+    "start": "electron .",
+    "build": "electron-builder"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "productName": "AcrylicHello",
+  "files": [
+    "index.html",
+    "main.js"
+  ],
   "devDependencies": {
-    "electron": "^45.8.2"
+    "electron": "^45.8.2",
+    "electron-builder": "^23.6.0"
   }
 }

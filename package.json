@@ -27,6 +27,11 @@
       "oneClick": false,
       "perMachine": false
     },
-    "publish": null
+    "publish": [
+    {
+      "provider": "github",
+      "disabled": true
+    }
+  ]
   }
 }

@@ -23,7 +23,9 @@
   },
   "configuration": {
     "nsis": {
-      "allowToUpdateWithCodeSign": false
+      "allowToUpdateWithCodeSign": false,
+      "oneClick": false,
+      "perMachine": false
     }
   }
 }

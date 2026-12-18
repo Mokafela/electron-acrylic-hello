@@ -17,6 +17,7 @@
     "index.html",
     "main.js"
   ],
+  "publish": null,
   "devDependencies": {
     "electron": "^45.8.2",
     "electron-builder": "^23.6.0"
@@ -26,7 +27,6 @@
       "allowToUpdateWithCodeSign": false,
       "oneClick": false,
       "perMachine": false
-    },
-    "publish": null
+    }
   }
 }
